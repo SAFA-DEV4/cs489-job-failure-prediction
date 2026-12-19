@@ -1,0 +1,10 @@
+# never commit credentials or data
+*.pem
+*.csv.gz
+borg_traces_data.csv
+data/
+out/
+logs/
+__pycache__/
+.venv/
+*.joblib
